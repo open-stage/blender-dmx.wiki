@@ -1,4 +1,4 @@
-## Download & Install
+# Download & Install
 
 First of all, make sure you have installed [Blender 2.9](https://www.blender.org/download/) or higher;
 Then, download the `zip` file:
@@ -23,6 +23,16 @@ To enable the addon, go to `Edit > Preferences > Add-ons`, search for "DMX" and 
 
 ![Install](https://i.imgur.com/Q1R0AzP.gif)
 
-## Scene Setup
+# Scene Setup
 
-## Save & Load
+## Background Color
+
+## Overlays
+
+## Volume
+
+### Preview Volume
+
+### Volume Scatter
+
+# Save & Load
