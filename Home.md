@@ -12,7 +12,7 @@ BlenderDMX offers both possibilities: `Eevee` real time renderer offers the dyna
 
 ![](https://i.ibb.co/rvpKYxB/render-eevee-7.png)
 
-### Contributing
+## Contributing
 
 I've put months of effort into this project, and it will always be free and open source. If it helps you, please consider donating:
 
