@@ -31,33 +31,13 @@ If you delete a fixture on the Viewport, it is deleted from the DMX show as well
 
 ![Add Fixture Menu](https://i.ibb.co/Dw8gSZy/blenderdmx-beta-fixture2.png)
 
-### Name
-
-Name of the Fixture. Should be unique on the show.
-
-### GDTF Profile
-
-Select the GDTF Profile from the BlenderDMX library.
-
-### DMX Mode
-
-Select the DMX Mode of the selected GDTF Profile.
-
-### Universe
-
-DMX Universe of the Fixture. It should exist on the `DMX > Universes Panel` in order for DMX to work properly.
-
-### Address
-
-DMX Address of the Fixture.
-
-### Gel Color
-
-A subtractive color filter applied to the lamp color. Useful for mimicing white balance on lamps.
-
-### Units
-
-How many fixtures should be created.
+- **Name:** Name of the Fixture. Should be unique on the show.
+- **GDTF Profile:** Select the GDTF Profile from the BlenderDMX library.
+- **DMX Mode:** Select the DMX Mode of the selected GDTF Profile.
+- **Universe:** DMX Universe of the Fixture. It should exist on the `DMX > Universes Panel` in order for DMX to work properly.
+- **Address:** DMX Address of the Fixture.
+- **Gel Color:** A subtractive color filter applied to the lamp color. Useful for mimicing white balance on lamps.
+- **Units:** How many fixtures should be created.
 
 ## Edit Fixture
 
@@ -69,9 +49,9 @@ If multiple fixtures are selected, there are a few differences:
 
 ![Edit Multiple Fixture](https://i.ibb.co/vDxDY5J/blenderdmx-beta-fixture4.png)
 
-- Name: If you keep the `*`, it keeps fixture names. Otherwise, it appends an integer index to the end of the given name for each fixture being edited.
-- GDTF Profile: If you don't select anything, features remain the same. Otherwise, it replaces every selected fixture with the selected profile.
-- DMX Mode: Same as GDTF Profile.
-- Universe: Same as GDTF Profile.
-- Address: The addresses are set starting at the first selected Fixture, and growing according to the fixture footprints.
-- Gel Color: Same as GDTF Profile.
+- **Name:** If you keep the `*`, it keeps fixture names. Otherwise, it appends an integer index to the end of the given name for each fixture being edited.
+- **GDTF Profile:** If you don't select anything, features remain the same. Otherwise, it replaces every selected fixture with the selected profile.
+- **DMX Mode:** Same as GDTF Profile.
+- **Universe:** Same as GDTF Profile.
+- **Address:** The addresses are set starting at the first selected Fixture, and growing according to the fixture footprints.
+- **Gel Color:** Same as GDTF Profile.
