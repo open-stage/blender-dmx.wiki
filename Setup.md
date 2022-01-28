@@ -38,7 +38,7 @@ When the Blender file is saved, all of the DMX data such as Universes, Fixtures 
 
 > :warning: Manipulating the `DMX` collection manually might corrupt the project file, be careful.
 
-# Panel: Setup
+# Setup
 
 ![Setup Panel](https://i.ibb.co/wyzx7cT/blenderdmx-beta-setup2.png)
 
