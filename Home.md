@@ -2,7 +2,7 @@
   <img src="https://i.ibb.co/Wn9wkH1/banner.png" />
 </p>
 
-**Welcome to the BlenderDMX Wiki!**
+## Welcome to the BlenderDMX Wiki!
 
 `BlenderDMX` is a DMX visualizer built inside `Blender`.
 
