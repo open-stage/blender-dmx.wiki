@@ -5,7 +5,7 @@ Then, download the addon `zip` file:
 
 - **LATEST RELEASE (STABLE)**
 
-   1. Download the [latest release](https://github.com/hugoaboud/BlenderDMX/releases/tag/v0.3.0-alpha) `dmx.zip` file
+   1. Download the [latest release](https://github.com/hugoaboud/BlenderDMX/releases/tag/v0.5.0-beta) `dmx.zip` file
 
 - **ROLLING RELEASE (UNSTABLE)**
 
