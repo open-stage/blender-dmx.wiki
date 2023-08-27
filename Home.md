@@ -6,10 +6,12 @@
 
 `BlenderDMX` is a DMX visualizer built inside `Blender`.
 
-As a Lighting Designer myself, I have always wanted a free DMX Visualizer
+A word from Hugo Aboud, the original creator of BlenderDMX:
+
+"As a Lighting Designer myself, I have always wanted a free DMX Visualizer
 capable of raytracing. The real-time results of commercial visualizers are cool
 for programming the dynamics, however there's usually no option to make it
-photorealistic.
+photorealistic."
 
 BlenderDMX offers both possibilities: `Eevee` real time renderer offers the
 dynamics, while `Cycles` offers stunning photorealistic results.
@@ -17,6 +19,21 @@ dynamics, while `Cycles` offers stunning photorealistic results.
 ![](https://i.ibb.co/rvpKYxB/render-eevee-7.png)
 
 ## Contributing
+
+If you like to help with coding, look at the [development
+branch](https://github.com/open-stage/blender-dmx/tree/development). Key
+differences from the version 1.x:
+
+- The whole system has been redesigned to be more modular. 
+- When importing geometries, `Parent` is now used. This ensures that child
+  geometries have correct rotations (biggest downside of the 1.x version
+- We need to improve parsing, right now, Geometry References are ignored.
+
+If you like to help with documentation, you can edit the wiki either directly
+or by cloning the wiki repo, this also allows you to add images into the folder
+`media`. That is preferable, rather then linking to imgur and other places.
+
+## Donations
 
 I've put months of effort into this project, and it will always be free and
 open source. If it helps you, please consider donating:

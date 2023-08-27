@@ -6,6 +6,34 @@ Fixtures.
 A GDTF Profile includes 3D Models, information about Geometry, DMX channels,
 Color Wheels and a lot of other properties a Lighting Fixture might have.
 
+## `v1.0` added the following possibilities:
+
+### 🪄 New Features:
+- Load glTF models
+- Initial Zoom support
+- Initial ColorSub_C/M/Y support
+- Pigtail settings
+- Show DMX channel count in list of DMX Modes
+- Live DMX Table
+- Pixel Control
+- Initial MVR support
+- Initial sACN support
+
+### 🪲 Bugfixes:
+- Render method moved to a Timer, to avoid segfaults
+- Avoid running atexit handler
+- Improved error handling
+- Fix crash when loading DMX Macros
+- Fix ColorAdd_R/G/B support
+- Improved error handling
+- Fix off-by-one error of ArtNet
+
+### 🔨 Technical Improvements:
+- Improved pygdtf library
+- Improved logging
+- Refactored model loading
+
+
 `v0.5` is currently able to:
 - Assembles a dynamic fixture object from a GDTF profile, either from
   primitives or custom models
