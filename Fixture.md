@@ -1,57 +1,6 @@
-# GDTF
+# GDTF Fixtures
 
-General Device Type Format (GDTF) is a business standard for defining Lighting
-Fixtures.
-
-A GDTF Profile includes 3D Models, information about Geometry, DMX channels,
-Color Wheels and a lot of other properties a Lighting Fixture might have.
-
-## `v1.0` added the following possibilities:
-
-### 🪄 New Features:
-- Load glTF models
-- Initial Zoom support
-- Initial ColorSub_C/M/Y support
-- Pigtail settings
-- Show DMX channel count in list of DMX Modes
-- Live DMX Table
-- Pixel Control
-- Initial MVR support
-- Initial sACN support
-
-### 🪲 Bugfixes:
-- Render method moved to a Timer, to avoid segfaults
-- Avoid running atexit handler
-- Improved error handling
-- Fix crash when loading DMX Macros
-- Fix ColorAdd_R/G/B support
-- Improved error handling
-- Fix off-by-one error of ArtNet
-
-### 🔨 Technical Improvements:
-- Improved pygdtf library
-- Improved logging
-- Refactored model loading
-
-
-`v0.5` is currently able to:
-- Assembles a dynamic fixture object from a GDTF profile, either from
-  primitives or custom models
-- Parse `Dimmer`, `ColorAdd_R`, `ColorAdd_G`, `ColorAdd_B`, `Pan` and `Tilt`
-  parameters
-- Parse `Lamp Power` and `Beam Angle` parameters
-
-`v0.5` is currently **not** able to:
-- Assemble fixtures with multiple Heads
-- Parse and use `Color Wheels`
-
-## Download and Build Profiles
-
-The [GDTF Share](https://gdtf-share.com/) contains profiles from multiple
-brands, as well as profiles built by the community.
-
-There's also a [GDTF Builder](https://fixturebuilder.gdtf-share.com/) available
-for creating and editing GDTF Profiles.
+Fixture profiles come from GDTF, [read details here](GdtfFixture.md).
 
 # Fixture
 
