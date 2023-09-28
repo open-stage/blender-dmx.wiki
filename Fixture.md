@@ -1,6 +1,6 @@
 # GDTF Fixtures
 
-Fixture profiles come from GDTF, [read details here](GdtfFixture.md).
+Fixture profiles come from GDTF, [read details here](GdtfFixture).
 
 # Fixture
 
