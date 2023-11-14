@@ -9,5 +9,3 @@
 - [[Programmer]] (wip)
 - [[Rendering]]
 
-**Developer info**
-- [[How to release]]
