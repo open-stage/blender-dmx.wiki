@@ -6,6 +6,20 @@ Fixtures.
 A GDTF Profile includes 3D Models, information about Geometry, DMX channels,
 Color Wheels and a lot of other properties a Lighting Fixture might have.
 
+## GDTF Share Integration in Blender
+
+GDTF files can be downloaded directly from Blender:
+
+* Register a free account on [GDTF Share](https://gdtf-share.com/) 
+* Fill in username and password into Blender-DMX addon preferences
+
+![Preferences](./media/preferences00.png)
+
+![Preferences](./media/preferences01.png)
+
+![GDTF Share integration](./media/gdtf_integration.png)
+
+
 ## Download and Build Profiles
 
 The [GDTF Share](https://gdtf-share.com/) contains profiles from multiple
