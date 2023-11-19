@@ -14,6 +14,16 @@ media servers, lasers or other devices used in the entertainment industry.
 A GDTF Profile includes 3D Models, information about Geometry, DMX channels, 
 Color Wheels and a lot of other properties a Lighting Fixture might have.
 
+## Download and Build Profiles
+
+The [GDTF Share](https://gdtf-share.com/) contains profiles from multiple
+brands, as well as profiles built by the community. GDTF Share is 
+fully [integrated](#gdtf-share-integration-in-blender) into Blender-DMX, allowing 
+downloading GDTF profiles directly from Blender-DMX.
+
+There's also a [GDTF Builder](https://fixturebuilder.gdtf-share.com/) available
+for creating and editing GDTF Profiles.
+
 ## Supported GDTF features:
 
 - A dynamic fixture object from a GDTF profile, either from
@@ -68,13 +78,4 @@ GDTF files can be downloaded directly from Blender:
 ![Preferences](./media/preferences01.png)
 
 ![GDTF Share integration](./media/gdtf_integration.png)
-
-
-## Download and Build Profiles
-
-The [GDTF Share](https://gdtf-share.com/) contains profiles from multiple
-brands, as well as profiles built by the community.
-
-There's also a [GDTF Builder](https://fixturebuilder.gdtf-share.com/) available
-for creating and editing GDTF Profiles.
 
