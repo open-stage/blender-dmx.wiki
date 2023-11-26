@@ -5,7 +5,8 @@
 - [[Setup]]
 - [[Fixture]]
     - [[GdtfFixture]]
-- [[DMX]] (wip)
+- [[DMX]]
+    - [[ArtNet]]
 - [[Programmer]] (wip)
 - [[Rendering]]
 
