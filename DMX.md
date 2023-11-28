@@ -4,9 +4,9 @@
 
 ## Input
 
-# [[ArtNet]]
+# [[sACN]]
 
-# sACN
+# [[ArtNet]]
 
 ## IPv4 Address
 

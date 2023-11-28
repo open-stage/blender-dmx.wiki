@@ -6,6 +6,7 @@
 - [[Fixture]]
     - [[GdtfFixture]]
 - [[DMX]]
+    - [[sACN]]
     - [[ArtNet]]
 - [[Programmer]] (wip)
 - [[Rendering]]

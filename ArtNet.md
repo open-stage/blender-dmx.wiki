@@ -1,7 +1,14 @@
+# Art-Net
+
+Note: Art-Net universes are enumerated from 0, so first Art-Net universe is 0
+
+### Enabling Art-Net
+
+![Art-Net](./media/artnet.png)
+
 # Connect Blender-DMX to DMX console via Art-Net on the same windows computer
 
 NOTE: The below has not been tested at all, [source](https://norbertrostaing.gitbook.io/blinderkitten/advanced-topics/use-capture-with-blinderkitten).
-
 
 If the software you use cannot send artnet to 127.0.0.1, you'll have to install a virtual netword card : 
 
