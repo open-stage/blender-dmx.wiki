@@ -7,8 +7,8 @@
     - [GDTF Fixture and MVR](GdtfFixture)
 - [[Groups]]
 - [[DMX]]
+    - [[Programmer]]
     - [[sACN]]
     - [[ArtNet]]
-- [[Programmer]]
 - [[Rendering]]
 
