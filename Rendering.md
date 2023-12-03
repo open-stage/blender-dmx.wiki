@@ -32,8 +32,6 @@ To enable the volumetric beams:
 * Check Enable Volume Scatter
 * Set Density to for example 0.1
 
-![image](https://github.com/open-stage/blender-dmx/assets/3680926/17fefa30-27ab-4a6e-abba-991517edb353)
-
 ![Volume](./media/volume.png)
 
 ### Tweak Volumetrics
