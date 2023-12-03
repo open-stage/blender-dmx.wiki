@@ -67,6 +67,9 @@ During GDTF and MVR import and also in 2D View, rendering is paused, to prevent 
 
 Switches the view to the TOP view, hides 3D models of fixtures and shows 2D symbol from GDTF. This 2D is aligned with 3D. Clicking on 2D will make 3D model of selected fixture visible and it can now by positioned and rotated. The 2D symbol will be also positioned and rotated in Z axis.
 
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/a6a0b2e9-4e56-438d-8d9a-072c320f7c71)
+
+
 ## Display Pigtails
 
 Show/Hide the Pigtail - position where the fixture's wiring connections are, typically indicating where back of the fixture is.
