@@ -14,11 +14,14 @@ In order to see the lense (emitter), you need to enable Material Preview:
 
 You can also see a "fake" beam cone by enabling the "Volume preview", but that is not a real beam:
 
+> :note: BlenderDMX now allows for the Volume preview cones to be displayed on Non, only Selected or on All fixtures.
+
 ![Beam](./media/beam003.png)
 
 To see the full volumetric beam, you need to use Rendered output and also enable the Volume box:
 
 ![Beam](./media/beam004.png)
+
 
 ### Beams
 
