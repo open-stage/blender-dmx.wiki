@@ -45,6 +45,10 @@ To enable the volumetric beams:
 * Samples: 128
 * Distribution: 0.1
 
+- **Start/end:** smaller values will make it more performant
+- **Tile size:** nice rendering but more compute demanding
+- **Samples:** bigger number makes it better but much more compute demanding
+
 ![Volumetrics](./media/volumetrics.png)
 
 You can always tweak these settings to your liking, also, check some [manuals and videos on the web](https://duckduckgo.com/?t=ffab&q=eevee+flicker) to see how you can make it look better.
