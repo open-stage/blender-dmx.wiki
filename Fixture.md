@@ -4,16 +4,18 @@ Fixture profiles come from GDTF, [read details here](GdtfFixture).
 
 # Fixture
 
-![Fixture Panel](./media/blenderdmx-beta-fixture1.png)
+Fixture represents a GDTF device. This can be a static/moving lighting fixture but also a truss or any other 3D object in a GDTF file.
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/0fffc0f5-5e8e-4f4b-97a2-9fe994123750)
 
 The `Fixture Panel` selection is synced to the Viewport.
 
-If you delete a fixture on the Viewport, it is deleted from the DMX show as
+If you delete a fixture on the Viewport, it is deleted from the DMX show and [[Groups]] as
 well.
 
 ## Add Fixture
 
-![Add Fixture Menu](./media/blenderdmx-beta-fixture2.png)
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/6593f146-b99b-4ec1-b62d-4879ba34a962)
 
 - **Name:** Name of the Fixture. Should be unique on the show.
 - **GDTF Profile:** Select the GDTF Profile from the BlenderDMX library.
@@ -22,13 +24,17 @@ well.
   Universes Panel` in order for DMX to work properly.
 - **Address:** DMX Address of the Fixture.
 - **Gel Color:** A subtractive color filter applied to the lamp color. Useful
-  for mimicing white balance on lamps.
+  for mimicking white balance on lamps.
 - **Units:** How many fixtures should be created.
+- **Fixture ID:** An ID of the fixture. Currently this is not used in BlenderDMX. It can be a number or text
+- **Display beams:** Eevee has limit of 120 beam per scene, so sometimes it is useful to create front facing devices only with the Emitter lens but without a beam
+- **Add Target:** When adding for example XYZ_X,Y,Z fixtures, the target is not needed. Also, sometimes the Target is not useful. This allows not to add it.
 
 ## Edit Fixture
 
 When editing, if a single Fixture is selected, the Edit Menu works exactly like
-the Add Menu, without the `Units` parameters.
+the Add Menu, without the `Units` parameters. As the editing can take a lot of time
+(the full GDTF needs to be re-evaluating) if choose `Re-address only`, only the Fixture ID, Universe and Address will be changed.
 
 ![Edit Single Fixture](./media/blenderdmx-beta-fixture3.png)
 
@@ -45,3 +51,6 @@ If multiple fixtures are selected, there are a few differences:
 - **Address:** The addresses are set starting at the first selected Fixture,
   and growing according to the fixture footprints.
 - **Gel Color:** Same as GDTF Profile.
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/e48ae529-640a-432d-856d-947e7eb50339)
+
