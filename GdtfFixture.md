@@ -3,7 +3,6 @@
 GDTF and MVR are open standards for the entertainment industry, 
 main site [GDTF Share](https://gdtf-share.com), documentation and projects on [GDTF.eu](https://gdtf.eu).
 
-
 # GDTF
 GDTF: The General Device Type Format is an open standard for describing 
 devices of the entertainment industry. 
@@ -24,14 +23,16 @@ downloading GDTF profiles directly from Blender-DMX.
 There's also a [GDTF Builder](https://fixturebuilder.gdtf-share.com/) available
 for creating and editing GDTF Profiles.
 
-## Supported GDTF features:
+## Supported GDTF features in BlenderDMX
+
+BlenderDMX utilizes GDTF files to be able to visualize a device. GDTF files from GDTF Share can be downloaded directly from BlenderDMX. Following GDTF properties are utilized:
 
 - A dynamic fixture object from a GDTF profile, either from
-  primitives or custom models from 3DS and GLB 
+  primitives or custom models from 3DS and GLB mesh files
 - GeometryReferences
 - BeamGeometry and it's attributes (Lamp Power, Beam Angle)
 - CameraGeometry (and selecting a view through the camera)
-- Pigtail geometry
+- Pigtail geometry (identifying typically back of the fixture)
 - 2D SVG symbol
 - [Supported GDTF Attributes](#supported-gdtf-attributes)
 - [GDTF Share integration](#gdtf-share-integration-in-blender)
@@ -39,9 +40,11 @@ for creating and editing GDTF Profiles.
 
 ## Supported GDTF Attributes
 
-- Dimmer
-- Pan
-- Tilt
+Features or properties of GDTF devices, controlled by DMX channels:
+
+- Dimmer (8/16bit)
+- Pan (8/16 bit)
+- Tilt (8/16bit)
 - Shutter (Strobe)
 - ColorAdd_R, G, B
 - ColorSub_C, M, Y
