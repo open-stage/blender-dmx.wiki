@@ -78,7 +78,8 @@ GDTF files can be downloaded directly from Blender:
 
 ![Preferences](./media/preferences00.png)
 
-![Preferences](./media/preferences01.png)
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/3da377dd-7b55-4b82-9432-eec19abaecca)
+
 
 ![GDTF Share integration](./media/gdtf_integration.png)
 
