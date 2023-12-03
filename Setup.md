@@ -55,3 +55,7 @@ Toggle the visibility of the Volume Box.
 ### Density
 
 Density of the `Volume Scatter`, basically the density of fog/haze in the room.
+
+## Beam rendering
+
+Read more about [how to render lighting beams](Rendering) in BlenderDMX.
