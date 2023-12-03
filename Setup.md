@@ -56,3 +56,27 @@ to lower value, like 0.1
 ## Beam rendering
 
 Read more about [how to render lighting beams](Rendering) in BlenderDMX.
+
+# Extras
+
+## Pause renderer
+
+During GDTF and MVR import and also in 2D View, rendering is paused, to prevent issues and to speed things up. This toggle is here in case it is by accident to re-enabled.
+
+## Display 2D View
+
+Switches the view to the TOP view, hides 3D models of fixtures and shows 2D symbol from GDTF. This 2D is aligned with 3D. Clicking on 2D will make 3D model of selected fixture visible and it can now by positioned and rotated. The 2D symbol will be also positioned and rotated in Z axis.
+
+## Display Pigtails
+
+Show/Hide the Pigtail - position where the fixture's wiring connections are, typically indicating where back of the fixture is.
+
+## Allow Selecting Geometries
+
+Normally, only Base and Target of the fixture can be selected. This option allows to select and move/rotate... any part of the fixture. This also allows the possibility to add IES files to the beam Spot light objects, see [documentation here](https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/ies.html) and some [tutorials on the web](https://duckduckgo.com/?t=ffab&q=blender+ies).
+
+## Logging
+
+You can enable higher level of logging via this menu. Normally, Errors are displayed, by choosing Warning, Debug or Info you gets more and more details in the console. If you experience issues, it is good to start Blender from a console to see what the logging output shows.
+
+
