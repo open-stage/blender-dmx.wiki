@@ -29,11 +29,19 @@ differences from the version 1.x:
   geometries have correct rotations (biggest downside of the 1.x version
 - We need to improve parsing, right now, Geometry References are ignored.
 
-If you like to help with documentation, you can edit the wiki either directly
-or by cloning the wiki repo, this also allows you to add images into the folder
-`media`. That is preferable, rather then linking to imgur and other places.
+## Help, support and donations
 
-## Donations
+### Documentation
+
+If you like to help with documentation, you can edit the wiki either directly or you can the wiki git repo.
+
+#### Images in the wiki
+
+You can paste images directly into the wiki web editor and images will be linked correctly. You can also add images via the git repo, use the folder `media`. Do not link images from imgur and so on, they will disappear over time. 
+
+### Donations
+
+Initially, Hugo put a donation link here. We keep it below for Hugo, if you like to support him:
 
 I've put months of effort into this project, and it will always be free and
 open source. If it helps you, please consider donating:
