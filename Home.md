@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./media/banner.png" />
+  <img src="https://github.com/open-stage/blender-dmx/assets/3680926/c7a8e6c5-786f-4f7b-88f5-374b8cb9e51e" />
 </p>
 
 ## Welcome to BlenderDMX!
