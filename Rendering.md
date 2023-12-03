@@ -14,7 +14,7 @@ In order to see the lense (emitter), you need to enable Material Preview:
 
 You can also see a "fake" beam cone by enabling the "Volume preview", but that is not a real beam:
 
-> :information_source: BlenderDMX now allows for the Volume preview cones to be displayed on Non, only Selected or on All fixtures.
+> :information_source: BlenderDMX now allows for the Volume preview cones to be displayed on None, only Selected fixture or on All fixtures.
 
 ![Beam](./media/beam003.png)
 
@@ -25,18 +25,18 @@ To see the full volumetric beam, you need to use Rendered output and also enable
 
 ### Beams
 
-To enable the volumentric beam:
+To enable the volumetric beams:
 
 * Click Update Volume Box
 * Check Disable Overlays
 * Check Enable Volume Scatter
-* Set Density to 0.02
+* Set Density to for example 0.1
 
-(You can always tweak these settings to your liking)
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/17fefa30-27ab-4a6e-abba-991517edb353)
 
 ![Volume](./media/volume.png)
 
-### Volumetrics
+### Tweak Volumetrics
 
 (This is in right side panel, under Render)
 
@@ -49,3 +49,4 @@ To enable the volumentric beam:
 
 ![Volumetrics](./media/volumetrics.png)
 
+You can always tweak these settings to your liking, also, check some [manuals and videos on the web](https://duckduckgo.com/?t=ffab&q=eevee+flicker) to see how you can make it look better.
