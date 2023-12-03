@@ -5,9 +5,10 @@
 - [[Setup]]
 - [[Fixture]]
     - [[GdtfFixture]]
+- [[Groups]]
 - [[DMX]]
     - [[sACN]]
     - [[ArtNet]]
-- [[Programmer]] (wip)
+- [[Programmer]]
 - [[Rendering]]
 
