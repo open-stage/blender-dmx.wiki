@@ -13,6 +13,14 @@ The `Fixture Panel` selection is synced to the Viewport.
 If you delete a fixture on the Viewport, it is deleted from the DMX show and [[Groups]] as
 well.
 
+## Fixture menu
+
+The fixture menu allows to Add/Edit/Delete a fixture. GDTF files can also be imported here. Full scene can be imported with the `Import MVR Scene`, you can read more about [MVR here](GdtfFixture#mvr).
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/e48ae529-640a-432d-856d-947e7eb50339)
+
+
+
 ## Add Fixture
 
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/6593f146-b99b-4ec1-b62d-4879ba34a962)
@@ -51,6 +59,3 @@ If multiple fixtures are selected, there are a few differences:
 - **Address:** The addresses are set starting at the first selected Fixture,
   and growing according to the fixture footprints.
 - **Gel Color:** Same as GDTF Profile.
-
-![image](https://github.com/open-stage/blender-dmx/assets/3680926/e48ae529-640a-432d-856d-947e7eb50339)
-
