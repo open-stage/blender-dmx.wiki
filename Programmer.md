@@ -1,6 +1,6 @@
 # Programmer
 
-BlenderDMX comes with a simple programmer.
+BlenderDMX comes with a simple programmer, for more precise work [[DMX]] is recommended.
 
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/47cf27c4-e387-432a-a13b-ff223cd0c9a9)
 
