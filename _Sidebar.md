@@ -4,7 +4,7 @@
 - [[Installation]]
 - [[Setup]]
 - [[Fixture]]
-    - [[GdtfFixture]]
+    - [GDTF Fixture and MVR](GdtfFixture)
 - [[Groups]]
 - [[DMX]]
     - [[sACN]]
