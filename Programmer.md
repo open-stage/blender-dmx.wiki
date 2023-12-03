@@ -11,6 +11,9 @@ To use the programmer:
 
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/b14e2b32-baa8-4327-abfc-b417c9e3310a)
 
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/e0a3061a-fac5-4e40-8de1-8d60ccaed1af)
+
+
 Following control attributes are available: Dimmer, Color, Pan & Tilt, Zoom, Shutter/Strobe.
 
 # Target
@@ -21,7 +24,6 @@ Each fixture can also be controlled via "Target" which is a virtual handle that 
 
 As the Target and DMX or Programmer can interfere with each other (DMX has priority), one can lock the fixtures in place, pointing to the Target by pressing the lock icon. The lock icon is then also displayed in the Fixture list:
 
-![image](https://github.com/open-stage/blender-dmx/assets/3680926/5b9108df-0dbd-431c-a249-4d89751465d2)
-
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/f842fd21-11e2-40ce-a65c-e4ebcd8c82e0)
 
 
