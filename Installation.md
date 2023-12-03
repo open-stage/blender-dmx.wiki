@@ -1,13 +1,12 @@
 ## Download & Install
 
-First of all, make sure you have installed [Blender 3.0](https://www.blender.org/download/) or higher;
-Then, download the `zip` file:
+First of all, make sure you have installed [Blender 3.0](https://www.blender.org/download/) or higher (4.x is also supported, but this new Blender is a bit slower at this point). Then, download the `zip` file:
 
 ### LATEST RELEASE (STABLE): v1.0.3
 
    1. From the [latest release](https://github.com/open-stage/blender-dmx/releases/latest) download the [blenderDMX_v1.0.3.zip](https://github.com/open-stage/blender-dmx/releases/download/v1.0.3/blenderDMX_v1.0.3.zip) file
 
-### ROLLING RELEASE (UNSTABLE)
+### ROLLING RELEASE (MAIN Branch)
 
    1. Download the [repository ZIP](https://codeload.github.com/open-stage/blender-dmx/zip/refs/heads/main) `blender-dmx-main.zip` file
    2. Inside the zip file is a folder called `blender-dmx-main`, rename this folder to `dmx`, keep the file zipped
