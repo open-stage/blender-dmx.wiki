@@ -10,7 +10,7 @@ In order to control or visualize devices a description of what device features a
 
 As the DMX512 contains 512 channels, it can for example control up to 512 Dimmers. Each Dimmer will have it's own address (1-511). If the device is for example LED fixture with RGB channels (3 channels) one can control 512/3 = 170 RGB fixtures. Each fixture will be addressed in such a way that it's channels are not overlapping with other fixtures, so for example: 1, 4, 7... More complex devices require more channels. If the dimmer or RGB control requires 16bit channels, then 2 channels per each function (dimmer, red, green, blue) are needed.
 
-Each device needs a DMX address, this is the "starting" DMX channel of the DMX signal. If more universes of DMX are used, a Universe number is also required.
+Each device needs a DMX address, this is the "starting" DMX channel of the DMX signal. If more universes of DMX are used, a Universe number is also required. If more devices are given the same DMX address, they will react together and cannot be controlled separately. This is sometimes wanted in order to save DMX addresses on the DMX console.
 
 # DMX Universes and DMX Protocols in BlenderDMX
 
