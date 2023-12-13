@@ -46,7 +46,8 @@ The `assets/osc_templates` directory contains a `default.json` file, the command
       "value": ""
     }
   ]
-}```
+}
+```
 
 All OSC handlers are located in file `osc_utils.py`, where the static methods of the `DMX_OSC_Handlers` class define the usage.
 
