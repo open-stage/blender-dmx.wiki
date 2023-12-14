@@ -30,7 +30,7 @@ BlenderDMX utilizes GDTF files to be able to visualize a device. GDTF files from
 - A dynamic fixture object from a GDTF profile, either from
   primitives or custom models from 3DS and GLB mesh files
 - GeometryReferences
-- BeamGeometry and it's attributes (Lamp Power, Beam Angle)
+- BeamGeometry and it's attributes (Lamp Power, Beam Angle, Beam Type)
 - CameraGeometry (and selecting a view through the camera)
 - Pigtail geometry (identifying typically back of the fixture)
 - 2D SVG symbol
@@ -62,7 +62,7 @@ screens, and other objects that are used in the entertainment industry.
 
 ## Supported MVR features
 
-- Fixtures (with Address, Focus Points, Fixture Color...)
+- Fixtures (with Address, Focus Points, Fixture Color, Fixture ID...)
 - Scene Objects (with Symbols and Symdef...)
 - Trusses
 - Layers
