@@ -68,6 +68,12 @@ screens, and other objects that are used in the entertainment industry.
 - Layers
 - Group Objects
 - more features as per [pymvr](https://github.com/open-stage/python-mvr) library
+- [MVR-xchange Protocol](#mvr-xchange-protocol)
+
+## MVR-xchange Protocol
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/135bfaef-8319-470c-86e0-210c068a1e61)
+
 
 ## GDTF Share Integration in Blender
 
