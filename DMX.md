@@ -22,6 +22,20 @@ A Universe is a group of 512 DMX channels. BlenderDMX supports the following pro
 
 # BlenderDMX DMX driver for Blender
 
-The BlenderDMX addon provides a custom DMX driver for Blender, allowing to use received DMX values and use them as input for any Blender property. To utilize this feature, `#bdmxX(u,a)` keyword can be used, where `X` can be `c` of `f`, where c stands for 8bit value, f stands for a 16bit value, the `u` is universe, `a` is an address. So to receive 8bit value from universe 1, address 20, this is the syntax: `#bdmxc(1, 20)`, to receive a 16bit value from universe 2, address 30, this is the syntax: `#bdmxf(2, 30)`. In order to see 3D objects being animated through this driver, the animation player but be in the "Play animation" state.
+The BlenderDMX addon provides a custom DMX driver for Blender, allowing to use received DMX values and use them as input for any Blender property. To utilize this feature, `#bdmxX(u,a)` keyword can be used, where `X` can be `8` of `16`, where 8 stands for 8bit value, 16 stands for a 16bit value, the `u` is universe, `a` is an address. 
+
+So to receive 8bit value from universe 1, address 20, this is the syntax: `#bdmx8(1, 20)`:
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/12976a7d-3664-48b8-990b-41e0c832bc67)
+
+To receive a 16bit value from universe 2, address 30 (and 31), this is the syntax: `#bdmx16(2, 30)`. 
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/f9029efe-d0e8-4c7d-a488-0f816458d3d1)
+
+In order to see 3D objects being animated through this driver, the animation player but be in the "Play animation" state:
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/c507c26d-cc63-4662-a45b-bc96ddf865bf)
+
+
 
 
