@@ -19,3 +19,9 @@ A Universe is a group of 512 DMX channels. BlenderDMX supports the following pro
 - BlenderDMX contains a simple [[Programmer]] for Dimmer, Pan, Tilt, Colors, Zoom and Strobe, universe counting starts from 0.
 - [[sACN]] protocol counts universes from 1, thus the first universe is 1, second 2...
 - [[ArtNet]] protocol counts universes from 0, thus the first universe is 0, second 1...
+
+# BlenderDMX DMX driver for Blender
+
+The BlenderDMX addon provides a custom DMX driver for Blender, allowing to use received DMX values and use them as input for any Blender property. To utilize this feature, `#bdmxX(u,a)` keyword can be used, where `X` can be `c` of `f`, where c stands for 8bit value, f stands for a 16bit value, the `u` is universe, `a` is an address. So to receive 8bit value from universe 1, address 20, this is the syntax: `#bdmxc(1, 20)`, to receive a 16bit value from universe 2, address 30, this is the syntax: `#bdmxf(2, 30)`. In order to see 3D objects being animated through this driver, the animation player but be in the "Play animation" state.
+
+
