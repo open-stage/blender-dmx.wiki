@@ -41,7 +41,7 @@ You can paste images directly into the wiki web editor and images will be linked
 
 ### Donations
 
-Initially, Hugo put a donation link here. We keep it below for Hugo, if you like to support him:
+Initially, Hugo put a donation link here. We keep it below for Hugo, if you like to support him. Be aware that this is not supporting this project itself. Thank you.
 
 I've put months of effort into this project, and it will always be free and
 open source. If it helps you, please consider donating:
