@@ -6,7 +6,7 @@ Note: Art-Net universes are enumerated from 0, so first Art-Net universe is 0
 
 Ideally, do not change the IP address settings and leave it at the default 0.0.0.0 .
 
-![Art-Net](./media/artnet.png)
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/813672b7-3516-46bc-bf61-867c01a1649f)
 
 # Using a console on the same computer
 
