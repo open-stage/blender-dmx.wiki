@@ -32,7 +32,7 @@ To receive a 16bit value from universe 2, address 30 (and 31), this is the synta
 
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/f9029efe-d0e8-4c7d-a488-0f816458d3d1)
 
-In order to see 3D objects being animated through this driver, the animation player but be in the "Play animation" state:
+In order to see 3D objects being animated through this driver, the animation player must be in the "Play animation" state:
 
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/c507c26d-cc63-4662-a45b-bc96ddf865bf)
 
