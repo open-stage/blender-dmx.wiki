@@ -1,6 +1,6 @@
 # Art-Net
 
-Note: Art-Net universes are enumerated from 0, so first Art-Net universe is 0
+> :information_source: Art-Net universes are enumerated from 0, so first Art-Net universe is 0
 
 ### Enabling Art-Net
 
