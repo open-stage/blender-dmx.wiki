@@ -6,7 +6,13 @@ Fixture profiles come from GDTF, [read details here](GdtfFixture).
 
 Fixture represents a GDTF device. This can be a static/moving lighting fixture but also a truss or any other 3D object in a GDTF file.
 
-![image](https://github.com/open-stage/blender-dmx/assets/3680926/0fffc0f5-5e8e-4f4b-97a2-9fe994123750)
+Listing mode:
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/d582d474-a5f6-4cac-9541-87eb5ff2898b)
+
+Edit mode:
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/8885b964-1dd3-4c21-a5e7-7e397eff1026)
 
 The `Fixture Panel` selection is synced to the Viewport.
 
