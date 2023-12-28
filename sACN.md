@@ -10,8 +10,7 @@ loopback interface, no complicated setup.
 
 Create Universe, set it to sACN, enable sACN Input:
 
-![sACN](./media/sacn.png)
-
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/fecc0d79-69d3-4b3f-9bb3-ea7dd87ad44c)
 ### Patch the fixture to the same universe
 
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/17aaa53b-af50-4e71-86e4-bf8ad10cf82c)
