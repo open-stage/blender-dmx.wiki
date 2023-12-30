@@ -23,6 +23,11 @@ To see the full volumetric beam, you need to use Rendered output and also enable
 ![Beam](./media/beam004.png)
 
 
+To prevent flicker, make sure that Play Animation is in the Play state:
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/c507c26d-cc63-4662-a45b-bc96ddf865bf)
+
+
 ### Beams
 
 To enable the volumetric beams:
