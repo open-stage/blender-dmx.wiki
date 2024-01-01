@@ -20,14 +20,14 @@ dynamics, while `Cycles` offers stunning photorealistic results.
 
 ## Contributing
 
-If you like to help with coding, look at the [development
-branch](https://github.com/open-stage/blender-dmx/tree/development). Key
-differences from the version 1.x:
+Help with coding and Blender is much appreciated! There are currently two main branches of development:
 
-- The whole system has been redesigned to be more modular. 
-- When importing geometries, `Parent` is now used. This ensures that child
-  geometries have correct rotations (biggest downside of the 1.x version
-- We need to improve parsing, right now, Geometry References are ignored.
+* [Main branch](https://github.com/open-stage/blender-dmx/tree/main), with working version of BlenderDMX of 1.x, which is still being actively developed. Fixing bugs and contributions should go here.
+* [Development branch](https://github.com/open-stage/blender-dmx/tree/development), which has been now stalled for months. Long term thinking and eventual redesign should go here. Key differences to v1.x:
+    - The whole system has been redesigned to be more modular. 
+    - When importing geometries, `Parent` is now used. This ensures that child
+          geometries have correct rotations (biggest downside of the 1.x version
+    - We need to improve parsing, right now, Geometry References are ignored.
 
 ## Help, support and donations
 
