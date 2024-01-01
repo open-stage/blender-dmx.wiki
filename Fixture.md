@@ -65,3 +65,7 @@ If multiple fixtures are selected, there are a few differences:
 - **Address:** The addresses are set starting at the first selected Fixture,
   and growing according to the fixture footprints.
 - **Gel Color:** Same as GDTF Profile.
+
+## Navigation between fixtures
+
+You can use `Ctrl-Left` / `Ctrl-Right` to go between fixtures (Previous/Next).
