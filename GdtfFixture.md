@@ -34,6 +34,7 @@ BlenderDMX utilizes GDTF files to be able to visualize a device. GDTF files from
 - CameraGeometry (and selecting a view through the camera)
 - Pigtail geometry (identifying typically back of the fixture)
 - 2D SVG symbol
+- media images (gobo) from wheels folder
 - [Supported GDTF Attributes](#supported-gdtf-attributes)
 - [GDTF Share integration](#gdtf-share-integration-in-blender)
 - more features as per [pygdtf](https://github.com/open-stage/python-gdtf) library
@@ -49,6 +50,8 @@ Features or properties of GDTF devices, controlled by DMX channels:
 - ColorAdd_R, G, B
 - ColorSub_C, M, Y
 - Zoom
+- Gobo1, Gobo2
+- Gobo1Pos, Gobo2Pos
 - XYZ_X, Y, Z
 - Rot_X, Y, Z
 
