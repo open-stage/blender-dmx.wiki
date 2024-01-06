@@ -55,6 +55,13 @@ Features or properties of GDTF devices, controlled by DMX channels:
 - XYZ_X, Y, Z
 - Rot_X, Y, Z
 
+> :information_source: ChannelFunctions and Physical Values are not implemented at the moment.
+
+> :information_source: In order to see gobo rotation and better gobo projection, the animation player must be in the "Play animation" state:
+
+![image](https://github.com/open-stage/blender-dmx/assets/3680926/c507c26d-cc63-4662-a45b-bc96ddf865bf)
+
+
 # MVR
 
 MVR: The My Virtual Rig file format is an open standard which allows 
