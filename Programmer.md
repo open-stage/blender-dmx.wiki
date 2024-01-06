@@ -14,7 +14,7 @@ To use the programmer:
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/e0a3061a-fac5-4e40-8de1-8d60ccaed1af)
 
 
-Following control attributes are available: Dimmer, Color, Pan & Tilt, Zoom, Shutter/Strobe.
+Following control attributes are available: Dimmer, Color, Pan, Tilt, Zoom, Gobo, GoboPos, Shutter/Strobe.
 
 # Target
 
