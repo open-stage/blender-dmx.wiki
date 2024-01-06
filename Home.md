@@ -18,6 +18,8 @@ dynamics, while `Cycles` offers stunning photorealistic results.
 
 ![](https://i.ibb.co/rvpKYxB/render-eevee-7.png)
 
+[gobo.webm](https://github.com/open-stage/blender-dmx/assets/3680926/0cb703b3-2234-49f3-a5d3-dd1bbd694b29)
+
 ## Contributing
 
 Help with coding and Blender is much appreciated! There are currently two main branches of development:
