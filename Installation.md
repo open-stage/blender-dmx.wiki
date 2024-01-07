@@ -2,9 +2,9 @@
 
 ### Blender installation
 
-Make sure you have installed [Blender 3.4](https://www.blender.org/download/) or higher (4.x is support). 
+Make sure you have installed [Blender 3.4](https://www.blender.org/download/) or higher (4.x is supported). 
 
-> :exclamation:   Do note that when importing MVR files, Blender 4.x can be 10x slower then Blender 3.x .
+> :exclamation:  Do note that when importing MVR files, Blender 4.x can be 10x slower then Blender 3.x .
 
 
 ### BlenderDMX installation
