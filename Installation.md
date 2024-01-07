@@ -1,12 +1,21 @@
 ## Download & Install
 
-First of all, make sure you have installed [Blender 3.0](https://www.blender.org/download/) or higher (4.x is also supported, but this new Blender is a bit slower at this point). Then, download the `zip` file:
+### Blender installation
 
-### LATEST RELEASE (STABLE): v1.0.3
+Make sure you have installed [Blender 3.4](https://www.blender.org/download/) or higher (4.x is support). 
 
-   1. From the [latest release](https://github.com/open-stage/blender-dmx/releases/latest) download the [blenderDMX_v1.0.3.zip](https://github.com/open-stage/blender-dmx/releases/download/v1.0.3/blenderDMX_v1.0.3.zip) file
+> :exclamation:   Do note that when importing MVR files, Blender 4.x can be 10x slower then Blender 3.x .
 
-### ROLLING RELEASE (MAIN Branch)
+
+### BlenderDMX installation
+
+Download the `zip` file:
+
+#### LATEST RELEASE (STABLE): v1.0.8
+
+   1. From the [latest release](https://github.com/open-stage/blender-dmx/releases/latest) download the [blenderDMX_v1.0.8.zip](https://github.com/open-stage/blender-dmx/releases/download/v1.0.3/blenderDMX_v1.0.8.zip) file
+
+#### ROLLING RELEASE (MAIN Branch)
 
    1. Download the [repository ZIP](https://codeload.github.com/open-stage/blender-dmx/zip/refs/heads/main) `blender-dmx-main.zip` file
    2. Inside the zip file is a folder called `blender-dmx-main`, rename this folder to `dmx`, keep the file zipped
