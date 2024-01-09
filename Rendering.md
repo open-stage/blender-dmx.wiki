@@ -57,3 +57,7 @@ To enable the volumetric beams:
 ![Volumetrics](./media/volumetrics.png)
 
 You can always tweak these settings to your liking, also, check some [manuals and videos on the web](https://duckduckgo.com/?t=ffab&q=eevee+flicker) to see how you can make it look better.
+
+## IES beams
+
+With the [option to select any geometry](../Setup#allow-selecting-geometries), one can add IES files to the beam Spot light objects, see [documentation here](https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/ies.html) and some [tutorials on the web](https://duckduckgo.com/?t=ffab&q=blender+ies).
