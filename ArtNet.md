@@ -13,7 +13,7 @@ Ideally, do not change the IP address settings and leave it at the default 0.0.0
 When using an Art-Net source on the same computer, you have to make sure to start and enable Art-Net **first** in the BlenderDMX.
 
 
-# BlenderDMX and QLCplus via Art-Net on the same computer
+### BlenderDMX and QLCplus via Art-Net on the same computer
 
 [QLCplus_BlenderDMX.webm](https://github.com/open-stage/blender-dmx/assets/3680926/17bf5c20-35fe-4e11-8122-0f58e46398e7)
 
