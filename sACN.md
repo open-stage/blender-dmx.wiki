@@ -16,7 +16,7 @@ Create Universe, set it to sACN, enable sACN Input:
 ![image](https://github.com/open-stage/blender-dmx/assets/3680926/17aaa53b-af50-4e71-86e4-bf8ad10cf82c)
 
 
-# BlenderDMX with Chamsys via sACN on the same machine
+### BlenderDMX with Chamsys via sACN on the same computer
 
 [Chamsys_BlenderDMX_sACN.webm](https://github.com/open-stage/blender-dmx/assets/3680926/6bd6d33f-532a-424f-a537-093870913d14)
 
