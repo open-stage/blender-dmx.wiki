@@ -11,9 +11,9 @@ Make sure you have installed [Blender 3.4](https://www.blender.org/download/) or
 
 Download the `zip` file:
 
-#### LATEST RELEASE (STABLE): v1.0.8
+#### LATEST RELEASE (STABLE): v1.1.0
 
-   1. From the [latest release](https://github.com/open-stage/blender-dmx/releases/latest) download the [blenderDMX_v1.0.8.zip](https://github.com/open-stage/blender-dmx/releases/download/v1.0.3/blenderDMX_v1.0.8.zip) file
+   1. From the [latest release](https://github.com/open-stage/blender-dmx/releases/latest) download the [blenderDMX_v1.1.0.zip](https://github.com/open-stage/blender-dmx/releases/download/v1.1.0/blenderDMX_v1.1.0.zip) file
 
 #### ROLLING RELEASE (MAIN Branch)
 
