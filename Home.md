@@ -6,7 +6,20 @@
 
 A DMX visualization tool inside <a href="https://blender.org">Blender</a>, designed to offer a free, easy and fully packed solution for Lighting Designers. Device definition is based on <a href="https://gdtf-share.com">GDTF Specification</a>, utilizing the Fixture library on <a href="https://gdtf-share.com">GDTF Share</a>. GDTF import is based on <a href="https://github.com/open-stage/python-gdtf">pygdtf</a> - Python GDTF library, <a href="https://gdtf-share.com">MVR</a> scene import is based on <a href="https://github.com/open-stage/python-mvr">pymvr</a> - Python MVR library. For more GDTF/MVR resources and news see <a href="https://gdtf.eu">GDTF.eu</a>.
 
-A word from Hugo Aboud, the original creator of BlenderDMX:
+## Usage and Features
+
+- BlenderDMX allows loading lighting fixture's definitions from [GDTF](GdtfFixture#gdtf) and also loading of complete scenes from [MVR](GdtfFixture#mvr).
+- Fixture's manipulation can be done internally in Blender or externally via [[DMX]] like [[ArtNet]] or [[sACN]].
+- External [[DMX]] or internal [[Programmer]] state can be recorded into Blender's timeline via [Keyframes recording](Keyframe-Animations-Recording).
+- BlenderDMX also offers dedicated [DMX driver for Blender](DMX#blenderdmx-dmx-driver-for-blender) to control any Blender property via external DMX signal.
+
+## Manual
+
+This wiki provides initial information about [[Installation]], [[Setup]] and [usage](Fixture) of BlenderDMX. See navigation menu on the right (or at the bottom on mobile) with chapters for each topic.
+
+## Motivation
+
+A word from Hugo Aboud, the initial creator of BlenderDMX:
 
 "As a Lighting Designer myself, I have always wanted a free DMX Visualizer
 capable of raytracing. The real-time results of commercial visualizers are cool
