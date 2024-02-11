@@ -10,6 +10,7 @@
     - [[Programmer]]
     - [[sACN]]
     - [[ArtNet]]
+- [Keyframe Animation and DMX Recording](Keyframe-Animations-Recording)
 - [[Rendering]]
 - [[OpenSoundControl]]
 
